@@ -1,0 +1,135 @@
+/* =========================================================
+   SK Ecoplant Materials — Design Tokens
+   ========================================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Gowun+Dodum&family=IBM+Plex+Sans+KR:wght@300;400;500;600;700&family=Noto+Sans+KR:wght@400;500;700;900&family=Source+Sans+3:wght@300;400;500;600;700;900&display=swap');
+
+:root {
+  --brand-black:    #0A0F14;
+  --brand-darkgray: #2E3640;
+  --brand-red:      #EA002C;
+  --brand-orange:   #FF7A00;
+
+  --sk-red:        var(--brand-red);
+  --sk-red-700:    #C40026;
+  --sk-red-800:    #9E001E;
+  --sk-orange:     var(--brand-orange);
+  --sk-orange-700: #E06A00;
+
+  --gray-0:   #FFFFFF;
+  --gray-50:  #F8FAFC;
+  --gray-100: #F4F6F8;
+  --gray-150: #EEF2F7;
+  --gray-200: #E5E9EE;
+  --gray-300: #CBD2DA;
+  --gray-400: #9BA5B0;
+  --gray-500: #6B7682;
+  --gray-600: #4A545F;
+  --gray-700: #2E3640;
+  --gray-800: #1A1F26;
+  --gray-900: #0A0F14;
+
+  --semantic-success: #0E8A52;
+  --semantic-warn:    #D97706;
+  --semantic-error:   #DC2626;
+  --semantic-info:    #0369A1;
+
+  --bg-1: var(--gray-0);
+  --bg-2: var(--gray-50);
+  --bg-3: var(--gray-150);
+  --bg-inverse: var(--gray-900);
+
+  --fg-1: var(--gray-900);
+  --fg-2: var(--gray-700);
+  --fg-3: var(--gray-500);
+  --fg-4: var(--gray-400);
+  --fg-inverse: var(--gray-0);
+
+  --accent:        var(--sk-red);
+  --accent-hover:  var(--sk-red-700);
+  --accent-active: var(--sk-red-800);
+  --accent-2:      var(--sk-orange);
+
+  --border-1: var(--gray-200);
+  --border-2: var(--gray-300);
+  --border-accent: var(--sk-red);
+
+  --link:        var(--fg-1);
+  --link-hover:  var(--sk-red);
+
+  --font-kr: 'IBM Plex Sans KR', 'Noto Sans KR', -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+  --font-kr-display: 'Gowun Dodum', 'IBM Plex Sans KR', 'Noto Sans KR', system-ui, sans-serif;
+  --font-en: 'Source Sans 3', 'Source Sans Pro', Inter, -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-display: 'IBM Plex Sans KR', 'Source Sans 3', 'Noto Sans KR', system-ui, sans-serif;
+  --font-body: var(--font-kr);
+  --font-mono: ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+
+  --fs-hero:    clamp(48px, 6.5vw, 96px);
+  --fs-display: clamp(36px, 4.5vw, 64px);
+  --fs-h1:      clamp(32px, 3.2vw, 48px);
+  --fs-h2:      clamp(26px, 2.4vw, 36px);
+  --fs-h3:      22px;
+  --fs-h4:      18px;
+  --fs-lead:    20px;
+  --fs-body:    16px;
+  --fs-sm:      14px;
+  --fs-xs:      12px;
+  --fs-eyebrow: 13px;
+
+  --lh-tight:   1.15;
+  --lh-display: 1.2;
+  --lh-heading: 1.35;
+  --lh-body:    1.7;
+  --lh-loose:   1.8;
+
+  --tracking-tight:   -0.02em;
+  --tracking-normal:  0;
+  --tracking-wide:    0.04em;
+  --tracking-eyebrow: 0.12em;
+
+  --fw-regular: 400;
+  --fw-medium:  500;
+  --fw-semibold:600;
+  --fw-bold:    700;
+  --fw-black:   900;
+
+  --space-0:   0;
+  --space-1:   4px;
+  --space-2:   8px;
+  --space-3:   12px;
+  --space-4:   16px;
+  --space-5:   24px;
+  --space-6:   32px;
+  --space-7:   48px;
+  --space-8:   64px;
+  --space-9:   96px;
+  --space-10: 128px;
+  --space-11: 160px;
+
+  --r-sm:  4px;
+  --r-md:  8px;
+  --r-lg:  16px;
+  --r-xl:  24px;
+  --r-pill: 999px;
+
+  --bw-hairline: 1px;
+  --bw-medium:   2px;
+  --bw-thick:    3px;
+
+  --shadow-sm: 0 1px 2px rgba(15,23,42,0.04), 0 1px 3px rgba(15,23,42,0.06);
+  --shadow-md: 0 4px 12px rgba(15,23,42,0.08), 0 2px 6px rgba(15,23,42,0.04);
+  --shadow-lg: 0 16px 40px rgba(15,23,42,0.12), 0 6px 16px rgba(15,23,42,0.06);
+  --shadow-xl: 0 32px 64px rgba(15,23,42,0.18), 0 12px 24px rgba(15,23,42,0.08);
+
+  --ease-standard:  cubic-bezier(0.4, 0, 0.2, 1);
+  --ease-emphasized: cubic-bezier(0.2, 0, 0, 1);
+  --dur-fast:   150ms;
+  --dur-normal: 300ms;
+  --dur-slow:   500ms;
+  --dur-slower: 800ms;
+
+  --content-max:  1280px;
+  --content-wide: 1440px;
+  --header-h:     72px;
+  --gutter:       24px;
+}

@@ -1,0 +1,14 @@
+@import './tokens.css';
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #fff;
+  color: var(--fg-1);
+  font-family: var(--font-body);
+}
+
+a { color: inherit; }
+button { font-family: inherit; }
